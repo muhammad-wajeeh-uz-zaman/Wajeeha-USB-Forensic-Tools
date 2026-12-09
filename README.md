@@ -5,12 +5,11 @@ protecting USB flash drives from the classic "shortcut virus" / autorun-style
 malware - the kind that hides your real files and drops a malicious
 `autorun.inf` + hidden `.exe` on every drive you plug in.
 
-<img width="714" height="696" alt="image" src="https://github.com/user-attachments/assets/ee08168d-994b-44b2-bef6-20ef157b18cc" />
-
-
 ![platform](https://img.shields.io/badge/platform-Windows-blue)
 ![powershell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE)
 ![license](https://img.shields.io/badge/license-MIT-green)
+
+<img width="714" height="696" alt="image" src="https://github.com/user-attachments/assets/ee08168d-994b-44b2-bef6-20ef157b18cc" />
 
 ## Features
 
